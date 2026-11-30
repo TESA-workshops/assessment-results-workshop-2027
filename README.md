@@ -75,16 +75,17 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | ARC    | Laura Alsip        | laura.alsip@dfo-mpo.gc.ca        |                 |
 | ARC    | Sheila Atchison    | sheila.atchison@dfo-mpo.gc.ca    |                 |
 | ARC    | Sam Fulton         | samantha.fulton@dfo-mpo.gc.ca    |                 |
-| GULF   | Daniel Ricard      | daniel.ricard@dfo-mpo.gc.ca      |                 |
+| GULF   | Daniel Ricard      | daniel.ricard@dfo-mpo.gc.ca      |Steering Committe|
 | GULF   | David Fishman      | david.fishman@dfo-mpo.gc.ca      |                 |
 | GULF   | Quentin Stoyel     | quentin.stoyel@dfo-mpo.gc.ca     |                 |
 | GULF   | Natalie Asselin    | natalie.asselin@dfo-mpo.gc.ca    |                 |
 | MAR    | Freya Keyser       | freya.keyser@dfo-mpo.gc.ca       |                 |
 | MAR    | Yihao Yin          | yihao.yin@dfo-mpo.gc.ca          |                 |
-| MAR    | Mike McMahon       | mike.mcMahon@dfo-mpo.gc.ca       |                 |
+| MAR    | Mike McMahon       | mike.mcmahon@dfo-mpo.gc.ca       |                 |
 | MAR    | Leslie Nasmith     | leslie.nasmith@dfo-mpo.gc.ca     |                 |
 | NCR    | Jason Ladell       | jason.ladell@dfo-mpo.gc.ca       |                 |
-| NL     | Laura Wheeland     | laura.wheeland@dfo-mpo.gc.ca     |                 |
+| NL     | Divya Varkey       | divya.varkey@dfo-mpo.gc.ca       |                 |
+| NL     | Aaron Adamack      | aarom.adamack@dfo-mpo.gc.ca      |                 |
 | NL     | Paul Regular       | paul.regular@dfo-mpo.gc.ca       |                 |
 | NL     | Hannah Murphy      | hannah.murphy@dfo-mpo.gc.ca      |                 |
 | NL     | Jenna Makrides     | jenna.makrides@dfo-mpo.gc.ca     |                 |
@@ -93,11 +94,11 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | PAC    | Erin Porzst        | erin.porszt@dfo-mpo.gc.ca        |                 |
 | PAC    | Zhipeng Wu         | zhipeng.wu@dfo-mpo.gc.ca         |                 |
 | PAC    | Erika Anderson     | Erika.anderson@dfo-mpo.gc.ca     |                 |
-| PAC    | Sean Anderson      | sean.anderson@dfo-mpo.gc.ca      |                 |
+| PAC    | Sean Anderson      | sean.anderson@dfo-mpo.gc.ca      |Steering Committe|
 | PAC    | Nick Fisch         | nick.fisch@dfo-mpo.gc.ca         |                 |
-| PAC    | Tom Bird           | tom.bird@dfo-mpo.gc.ca           |                 |
+| PAC    | Tom Bird           | tom.bird@dfo-mpo.gc.ca           |Steering Committe|
 | PAC    | Meghan Burton      | meghan.burton@dfo-mpo.gc.ca      |                 |
-| PAC    | Robyn Forrest      | robyn.forrest@dfo-mpo.gc.ca      |                 |
+| PAC    | Robyn Forrest      | robyn.forrest@dfo-mpo.gc.ca      |Steering Committe|
 | QC     | Mathieu Desgagnés  | mathieu.desgagnes@dfo-mpo.gc.ca  |                 |
  
 
