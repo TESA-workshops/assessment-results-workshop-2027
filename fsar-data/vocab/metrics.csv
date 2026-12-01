@@ -6,7 +6,7 @@ spawning_stock,Spawning stock,Stock reproducteur,stock,series,both,mass|count,Sp
 total_stock,Total stock,Stock total,stock,series,both,mass|count,Whole stock above any age cutoff given by `min_age`.
 exploitable_stock,Exploitable stock,Stock exploitable,stock,series,both,mass|count,"Component vulnerable to the fishery (vulnerable or fishable biomass). Say in `notes` what it is vulnerable to."
 index,Index,Indice,stock,series,both,index,"Survey or fishery index of stock size from the source given in `survey`. Only for assessments based on an index rather than a population model."
-status_score,Composite status score,Score d'état composite,stock,series,stock,score,"Score combining several indicators into one measure of stock status (e.g. a stock health index, or the proportion of CUs above red WSP status for a salmon SMU). Describe the scoring in `notes`."
+status_score,Composite status score,Score d'état composite,stock,series,stock,score,"Score combining several indicators into one measure of stock status (e.g. a stock health index, or, for a salmon SMU, the proportion of its CUs with Wild Salmon Policy status above red). Describe the scoring in `notes`."
 limit_reference,LRP,PRL,stock,reference,stock,mass|count|index|score,Limit reference point.
 upper_stock_reference,USR,PRS,stock,reference,stock,mass|count|index|score,Upper stock reference point.
 target_reference,TRP,PRC,stock,reference,stock,mass|count|index|score,Target reference point.

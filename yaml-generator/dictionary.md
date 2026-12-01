@@ -48,7 +48,7 @@ Include the stock-size series the assessment estimates.
 | `total_stock` | Total stock | mass, count | Whole stock, above any minimum age given in `min_age`. |
 | `exploitable_stock` | Exploitable stock | mass, count | Part of the stock vulnerable to the fishery. Say in `notes` what it's vulnerable to, such as which fleet and when in the year. |
 | `index` | Index | index | Survey or fishery index of stock size, from the source named in `survey`. Use this only if status is judged from an index rather than a population model. If a model is fit to the surveys, give its estimated stock size instead. One index per assessment. |
-| `status_score` | Composite status score | `score` | Use this only if status is judged from a score that combines several indicators (e.g. a snow crab stock health index, or the proportion of CUs above red WSP status for a salmon SMU). Describe the scoring in `notes`. Stock file only. Has no interval or ratios. |
+| `status_score` | Composite status score | `score` | Use this only if status is judged from a score that combines several indicators (e.g. a snow crab stock health index, or, for a salmon SMU, the proportion of its CUs with Wild Salmon Policy status above red). Describe the scoring in `notes`. Stock file only. Has no interval or ratios. |
 | `limit_reference` | LRP | same as its series | Limit reference point. `basis` and `multiplier` say what it is (e.g. 0.4 B_MSY). |
 | `upper_stock_reference` | USR | same as its series | Upper stock reference point. |
 | `target_reference` | TRP | same as its series | Target reference point. |
