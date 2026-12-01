@@ -194,7 +194,7 @@ Each column's units go in its `units:` field, using one of these codes:
 | count | `n` (number), `thousands`, `millions`, `billions` |
 | rate | `1/yr` (instantaneous annual rate) |
 | proportion | `proportion` (0 to 1) |
-| index | `kg/tow`, `n/tow`, `kg/km2`, `n/km2`, `kg/trap`, `relative` (scaled to a reference period, e.g. mean = 1) |
+| index | `kg/tow`, `n/tow`, `kg/km2`, `n/km2`, `kg/trap`, `kg/h` (kg/hour), `n/m2`, `g/m2`, `n/m` (number per metre, e.g. of shoreline), `relative` (scaled to a reference period, e.g. mean = 1) |
 | score | `score` (points on a status scoring scale) |
 
 The rest of the file (`stock:`, `method:`, `meeting:`, `publications:` and so on) is explained in the comments of the YAML template the form downloads.

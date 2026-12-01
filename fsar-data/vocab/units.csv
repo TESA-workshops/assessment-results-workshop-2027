@@ -13,5 +13,9 @@ n/tow,index,1,number/tow,nombre/trait,Individuals per survey tow
 kg/km2,index,1,kg/km²,kg/km²,Kilograms per square kilometre
 n/km2,index,1,number/km²,nombre/km²,Individuals per square kilometre
 kg/trap,index,1,kg/trap,kg/casier,Kilograms per trap haul
+kg/h,index,1,kg/hour,kg/heure,Kilograms per hour of fishing or survey effort
+n/m2,index,1,number/m²,nombre/m²,Individuals per square metre
+g/m2,index,1,g/m²,g/m²,Grams per square metre
+n/m,index,1,number/m,nombre/m,Individuals per metre (e.g. of shoreline or transect)
 relative,index,1,relative,relatif,Index scaled to a reference period (e.g. mean = 1)
 score,score,1,score,score,Points on a status scoring scale
