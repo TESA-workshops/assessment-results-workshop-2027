@@ -375,10 +375,10 @@ const METRIC_FIELDS = {
   catch:                 { units: "yes", notes: "no" },
   total_allowable_catch: { units: "yes", notes: "no" },
   msy:                   { units: "yes", notes: "no" },
-  spawning_stock:        { units: "yes", min_age: "no", max_age: "no", notes: "no" },
-  total_stock:           { units: "yes", min_age: "no", max_age: "no", notes: "no" },
-  exploitable_stock:     { units: "yes", min_age: "no", max_age: "no", notes: "no" },
-  index:                 { units: "yes", survey: "yes", min_age: "no", max_age: "no", notes: "no" },
+  spawning_stock:        { units: "yes", min_age: "no", max_age: "no", min_size: "no", max_size: "no", notes: "no" },
+  total_stock:           { units: "yes", min_age: "no", max_age: "no", min_size: "no", max_size: "no", notes: "no" },
+  exploitable_stock:     { units: "yes", min_age: "no", max_age: "no", min_size: "no", max_size: "no", notes: "no" },
+  index:                 { units: "yes", survey: "yes", min_age: "no", max_age: "no", min_size: "no", max_size: "no", notes: "no" },
   status_score:          { units: "yes", notes: "no" },
   limit_reference:       { units: "yes", applies_to: "if", basis: "if", multiplier: "if", period: "if", percentile: "if", notes: "no" },
   upper_stock_reference: { units: "yes", applies_to: "if", basis: "if", multiplier: "if", period: "if", percentile: "if", notes: "no" },
@@ -392,7 +392,7 @@ const METRIC_FIELDS = {
   recruitment:           { units: "yes", age: "yes", notes: "no" },
   recruitment_deviation: { age: "no", notes: "no" },
 };
-const NUMBER_FIELDS = ["multiplier", "min_age", "max_age", "age", "percentile", "spr"];
+const NUMBER_FIELDS = ["multiplier", "min_age", "max_age", "min_size", "max_size", "age", "percentile", "spr"];
 
 const FIELD_LABELS = {
   units: ["Units", "Unités"],
@@ -405,6 +405,8 @@ const FIELD_LABELS = {
   type: ["How F is summarized", "Calcul de F"],
   min_age: ["Min age", "Âge min."],
   max_age: ["Max age", "Âge max."],
+  min_size: ["Min size (mm)", "Taille min. (mm)"],
+  max_size: ["Max size (mm)", "Taille max. (mm)"],
   age: ["Age at recruitment", "Âge au recrutement"],
   survey: ["Survey or fishery", "Relevé ou pêche"],
   notes: ["Notes", "Notes"],
@@ -417,6 +419,8 @@ const HINTS = {
   multiplier: ["e.g. 0.4 for 0.4 B_MSY", "p. ex. 0.4 pour 0.4 B_RMD"],
   removal_multiplier: ["e.g. 1 for F_MSY", "p. ex. 1 pour F_RMD"],
   max_age: ["Blank = plus group", "Vide = groupe plus"],
+  min_size: ["e.g. a legal size limit; say what's measured in notes", "p. ex. une taille légale; précisez la mesure dans les notes"],
+  max_size: ["Blank = no maximum", "Vide = pas de maximum"],
   percentile: ["50 for the median", "50 pour la médiane"],
   spr: ["40 for F40%", "40 pour F40%"],
   survey: ["e.g. RV summer survey", "p. ex. relevé de recherche d'été"],
@@ -934,6 +938,7 @@ function metricField(m, f) {
   }
   if (f === "min_age" || f === "max_age" || f === "age") spec.numeric = true;
   if (f === "max_age" && m.id !== "fishing_pressure") spec.hint = tr(...HINTS.max_age);
+  if (f === "min_size" || f === "max_size") { spec.numeric = true; spec.hint = tr(...HINTS[f]); }
   if (f === "survey") spec.placeholder = tr(...HINTS.survey);
   if (f === "notes") {
     spec.wide = true;
@@ -1059,7 +1064,7 @@ function todoItems() {
       }
       const v = f[name];
       if (isRequired(m.id, name) && isBlank(v)) add(path, prefix + lowerFirst(fieldLabel(name)));
-      if (["multiplier", "percentile", "spr"].includes(name) && !isNumber(v)) add(path, prefix + lowerFirst(fieldLabel(name)) + tr(" must be a number", " doit être un nombre"));
+      if (["multiplier", "percentile", "spr", "min_size", "max_size"].includes(name) && !isNumber(v)) add(path, prefix + lowerFirst(fieldLabel(name)) + tr(" must be a number", " doit être un nombre"));
       if (["min_age", "max_age", "age"].includes(name) && !isWhole(v)) add(path, prefix + lowerFirst(fieldLabel(name)) + tr(" must be a whole number", " doit être un nombre entier"));
     }
     const options = seriesOptions(m.id);
@@ -1446,6 +1451,7 @@ function buildTemplate() {
     }
     if (f === "survey") hint = hintText("survey");
     if (f === "max_age" && m.id !== "fishing_pressure") hint = hintText("max_age");
+    if (f === "min_size" || f === "max_size") hint = hintText(f);
     if (f === "age" && m.id === "recruitment") hint = lowerFirst(fieldLabel("age"));
     if (f === "applies_to") hint = m.id === "fishing_pressure"
       ? hintText("fp_applies_to") + colon() + bar(STOCK_SERIES.filter(s => s !== "status_score"))

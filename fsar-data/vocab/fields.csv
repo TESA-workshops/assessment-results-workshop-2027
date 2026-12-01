@@ -9,6 +9,8 @@ spr,number,,Spawning potential ratio in percent for `basis: f_spr` (e.g. 40).
 type,string,values.csv,How fishing pressure in 1/yr (F) is summarized across ages.
 min_age,integer,,Youngest age included.
 max_age,integer,,Oldest age included. Omitted means a plus group.
+min_size,number,,"Smallest size included, in mm (e.g. a legal size limit)."
+max_size,number,,"Largest size included, in mm. Omitted means no maximum."
 age,integer,,Age at recruitment.
 survey,string,,Name of the survey or fishery the index comes from.
 bounds,logical,,"`true` if the metric's column has `_lower` / `_upper` bounds (in either CSV)."

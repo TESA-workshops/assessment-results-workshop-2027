@@ -44,7 +44,7 @@ Include the stock-size series the assessment estimates.
 
 | Column | Label | Units | Description |
 |---|---|---|---|
-| `spawning_stock` | Spawning stock | mass, count | Spawning (mature) part of the stock: SSB in mass units, spawner abundance in count units. Ages can go in `min_age` / `max_age`. |
+| `spawning_stock` | Spawning stock | mass, count | Spawning (mature) part of the stock: SSB in mass units, spawner abundance in count units. Ages can go in `min_age` / `max_age`, sizes in `min_size` / `max_size`. |
 | `total_stock` | Total stock | mass, count | Whole stock, above any minimum age given in `min_age`. |
 | `exploitable_stock` | Exploitable stock | mass, count | Part of the stock vulnerable to the fishery. Say in `notes` what it's vulnerable to, such as which fleet and when in the year. |
 | `index` | Index | index | Survey or fishery index of stock size, from the source named in `survey`. Use this only if status is judged from an index rather than a population model. If a model is fit to the surveys, give its estimated stock size instead. One index per assessment. |
@@ -168,6 +168,7 @@ Fields a metric entry can have:
 | `notes` | all | Free text. |
 | `survey` | `index` | Required. The survey or fishery the index comes from (e.g. RV summer survey). |
 | `min_age`, `max_age` | stock-size series, `fishing_pressure`, `natural_mortality` | Whole numbers. Leave `max_age` blank for a plus group. Required for `fishing_pressure` when `type` is `average`. |
+| `min_size`, `max_size` | stock-size series | Size range included, in mm (e.g. a legal size limit for `exploitable_stock`). Say what's measured (e.g. test diameter) in `notes`. Leave `max_size` blank for no maximum. |
 | `age` | `recruitment`, `recruitment_deviation` | Age at recruitment, a whole number. Required for `recruitment`. |
 | `type` | `fishing_pressure` | Required when units are `1/yr`: `average` (over ages), `apical` (fully selected) or `aggregate` (no age structure). |
 | `applies_to` | reference points, thresholds, `fishing_pressure` | The stock-size series it's compared to (or, for a harvest rate, that catch is divided by). Required if there's more than one stock-size series. |

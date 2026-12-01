@@ -10,18 +10,24 @@ msy,notes,no,
 spawning_stock,units,yes,
 spawning_stock,min_age,no,
 spawning_stock,max_age,no,
+spawning_stock,min_size,no,
+spawning_stock,max_size,no,
 spawning_stock,bounds,if,its column has _lower/_upper
 spawning_stock,ratios,if,there are ratio columns for it
 spawning_stock,notes,no,
 total_stock,units,yes,
 total_stock,min_age,no,
 total_stock,max_age,no,
+total_stock,min_size,no,
+total_stock,max_size,no,
 total_stock,bounds,if,its column has _lower/_upper
 total_stock,ratios,if,there are ratio columns for it
 total_stock,notes,no,
 exploitable_stock,units,yes,
 exploitable_stock,min_age,no,
 exploitable_stock,max_age,no,
+exploitable_stock,min_size,no,
+exploitable_stock,max_size,no,
 exploitable_stock,bounds,if,its column has _lower/_upper
 exploitable_stock,ratios,if,there are ratio columns for it
 exploitable_stock,notes,no,
@@ -29,6 +35,8 @@ index,units,yes,
 index,survey,yes,
 index,min_age,no,
 index,max_age,no,
+index,min_size,no,
+index,max_size,no,
 index,bounds,if,its column has _lower/_upper
 index,ratios,if,there are ratio columns for it
 index,notes,no,
