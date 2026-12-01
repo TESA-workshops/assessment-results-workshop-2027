@@ -120,7 +120,7 @@ components:
       fr: Section nord
 ```
 
-The component file takes the same columns as the stock file, except the reference points (`limit_reference`, `upper_stock_reference`, `target_reference`, `removal_reference`) and `msy`, which belong to the stock.
+The component file takes the same columns as the stock file, except the reference points (`limit_reference`, `upper_stock_reference`, `target_reference`, `removal_reference`), which belong to the stock.
 Components have thresholds instead of reference points:
 
 | Column | Label | Units | Description |

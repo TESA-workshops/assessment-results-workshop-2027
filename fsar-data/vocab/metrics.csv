@@ -1,7 +1,7 @@
 metric,label_en,label_fr,panel,role,level,dimensions,description
 catch,Catch,Prises,catch,series,both,mass|count,Total removals.
 total_allowable_catch,TAC,TAC,catch,context,both,mass|count,Total allowable catch.
-msy,MSY,RMD,catch,context,stock,mass|count,"Maximum sustainable yield, if estimated. Repeated each year like a reference point."
+msy,MSY,RMD,catch,context,both,mass|count,"Maximum sustainable yield, if estimated. Repeated each year like a reference point."
 spawning_stock,Spawning stock,Stock reproducteur,stock,series,both,mass|count,Spawning (mature) component. In mass units this is SSB; in count units it is spawner abundance.
 total_stock,Total stock,Stock total,stock,series,both,mass|count,Whole stock above any age cutoff given by `min_age`.
 exploitable_stock,Exploitable stock,Stock exploitable,stock,series,both,mass|count,"Component vulnerable to the fishery (vulnerable or fishable biomass). Say in `notes` what it is vulnerable to."
