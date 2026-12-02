@@ -91,7 +91,7 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | NL     | Jenna Makrides     | jenna.makrides@dfo-mpo.gc.ca     |                 |
 | NL     | Elizabeth Coughlan | elizabeth.coughlan@dfo-mpo.gc.ca |                 |
 | PAC    | Dylan Glaser       | dylan.glaser@dfo-mpo.gc.ca       |                 |
-| PAC    | Erin Porzst        | erin.porszt@dfo-mpo.gc.ca        |                 |
+| PAC    | Erin Porszt        | erin.porszt@dfo-mpo.gc.ca        |                 |
 | PAC    | Zhipeng Wu         | zhipeng.wu@dfo-mpo.gc.ca         |                 |
 | PAC    | Erika Anderson     | Erika.anderson@dfo-mpo.gc.ca     |                 |
 | PAC    | Sean Anderson      | sean.anderson@dfo-mpo.gc.ca      |Steering Committe|
