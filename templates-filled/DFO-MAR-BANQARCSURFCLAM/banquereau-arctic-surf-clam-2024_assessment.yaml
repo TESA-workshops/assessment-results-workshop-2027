@@ -1,0 +1,64 @@
+entered_by:
+  name: Leslie Nasmith
+  email: Leslie.Nasmith@dfo-mpo.gc.ca
+  date: 2026-12-07
+
+year_assessed: 2024
+assessment_type: full
+
+stock:
+  name:
+    en: Banquereau Arctic Surf Clam
+    fr: mactre de Stimpson sur le Banquereau
+  species:
+    scientific: Mactromeris polynyma
+    en: Arctic Surf Clam
+    fr: Mactre de Stimpson
+    aphia_id: 156863
+  area:
+    en: Banquereau
+    fr: Banquereau
+  region: maritimes
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+method:
+  type: delay_difference
+  software: tmb
+
+meeting:
+  date: 2026-04-15
+  url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/0848b30c-79e9-4493-8611-9173b3fe36f7?lang=en
+
+publications:
+  - series: fsar
+    number: 2026/034
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/0848b30c-79e9-4493-8611-9173b3fe36f7?lang=en
+    title:
+      en: Stock Assessment for Arctic Surf Clam on Banquereau to the End of 2024
+      fr: Évaluation du stock de mactre de Stimpson sur le Banquereau jusqu’à la fin de 2024
+    authors:
+      - given: Leslie
+        family: Nasmith
+
+interval:
+  level: 0.95
+  type: confidence
+
+metrics:
+  total_allowable_catch:
+    units: t
+  exploitable_stock:
+    units: kt
+    bounds: true
+    notes: vulnerable to hydraulic dredge. No age or size restrictions in this fishery.
+  fishing_pressure:
+    units: proportion
+    bounds: true
+  removal_reference:
+    units: proportion
+    basis: other
+    multiplier: 1
+    notes: "Mean long-term (2015–23) upper 90% CI of exploitation of \ntotal biomass"
