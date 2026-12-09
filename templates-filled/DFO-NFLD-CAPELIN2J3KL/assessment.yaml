@@ -1,0 +1,73 @@
+entered_by:
+  name: Hannah Murphy
+  email: Hannah.Murphy@dfo-mpo.gc.ca
+  date: 2026-12-07
+
+year_assessed: 2025
+assessment_type: full
+
+stock:
+  name:
+    en: 2J3KL Capelin
+    fr: 2J3KL Capelan
+  species:
+    scientific: Mallotus villosus
+    en: Capelin
+    fr: Capelan
+  area:
+    en: NAFO 2J3KL and NAFO subdivision 3Ps
+    fr: OPANO 2J3KL3Ps
+  region: newfoundland_labrador
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+method:
+  type: other
+  software: r
+  notes: Capelin forecast model that produces in-season and one year forecasts. This is a custom model (Lewis et al. 2019, MEPS 616:171-183). The forecast model predicts the spring acoustic-trawl biomass index.
+
+meeting:
+  date: 2026-03-03
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/b86706b2-3805-4b32-ac49-cbe375d26d66?lang=en
+  csas_process: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/b86706b2-3805-4b32-ac49-cbe375d26d66?lang=en
+
+publications:
+  - series: fsar
+    number: 2026/025
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/0b510cdd-196f-4cbb-8501-513d829279cb?lang=en
+    title:
+      en: Stock Assessment of Divisions 2J+3KL Capelin to 2025
+      fr: Évaluation des stocks de capelan dans les divisions 2J et 3KL jusqu’en 2025
+    authors:
+      - given: DFO
+
+interval:
+  level: 0.95
+  type: credible
+
+metrics:
+  catch:
+    units: t
+  total_allowable_catch:
+    units: t
+  total_stock:
+    units: kt
+    min_age: 1
+    max_age: 5
+    min_size: 70 mm
+    max_size: 210 mm
+    bounds: true
+    notes: This is really an index, based on an acoustic-trawl survey of a portion of the stock area (3L). The spring acoustic-trawl survey of the 3L nursery area primarily targets the immature, non-migratory portion of the stock. But, it does capture all ages and maturing fish. The forecast model predicts this biomass index (in season and one year forecast).
+  limit_reference:
+    units: kt
+    basis: other
+    notes: "Calculated with the capcod model, so the LRP is based on how much capelin Atlantic cod needs to maintain its LRP (Koen-Alonso et al. 2021 Frontiers in Marine Science doi: 10.3389/fmars.2021.579946)"
+  fishing_pressure:
+    units: proportion
+    notes: A proxy F using the mature portion of the stock from the acoustic survey, landings, and a q=1 in the acoustic survey.
+  recruitment:
+    units: "n"
+    age: age-0
+    notes: larval index used in forecast model. Density is the measurement (individuals per m-3)
