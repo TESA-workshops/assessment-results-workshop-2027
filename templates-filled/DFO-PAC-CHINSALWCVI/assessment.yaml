@@ -1,0 +1,133 @@
+entered_by:
+  name: Erika Anderson
+  email: erika.anderson@dfo-mpo.gc.ca
+  date: 2026-11-27
+
+year_assessed: 2024
+assessment_type: full
+
+stock:
+  name:
+    en: Chinook salmon West Coast of Vancouver Island
+    fr: Saumon chinook côte ouest de l’île de Vancouver
+  species:
+    scientific: Oncorhynchus tshawytscha
+    en: Chinook Salmon
+    fr: Saumon quinnat
+    aphia_id: 158075
+  region: pacific
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+components:
+  CK-31:
+    name:
+      en: WEST VANCOUVER ISLAND-SOUTH_FA_0.x
+      fr: OUEST DE L’ÎLE DE VANCOUVER-SUD_FA_0.X
+  CK-32:
+    name:
+      en: WEST VANCOUVER ISLAND-NOOTKA AND KYUQUOT_FA_0.x
+      fr: OUEST DE L’ÎLE DE VANCOUVER-NOOTKA ET KYUQUOT_FA_0.x
+  CK-33:
+    name:
+      en: WEST VANCOUVER ISLAND-NORTH_FA_0.x
+      fr: OUEST DE L’ÎLE DE VANCOUVER-NORD_FA_0.X
+
+method:
+  type: other
+  software: tmb
+  notes: Habitat-based, data-limited approaches were used to inform benchmarks and status. Alternative estimates were derived from CU-specific run reconstruction analyses as sensitivity analyses and were not selected as the candidate reference points reported in the Science Response.
+
+meeting:
+  date: 2024-04-29
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/17c8e759-c639-430c-a589-c368489c7cf9?lang=en
+  csas_process: https://dmapps/en/csas-sccs/processes/717/view/
+
+publications:
+  - series: sr
+    number: 2025/021
+    year: 2025
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/54f9e02c-8c5f-431b-8059-225f13d1735f?lang=en
+    title:
+      en: West Coast of Vancouver Island Natural-Origin Chinook Salmon (Oncorhynchus tshawytscha) Stock Assessment in 2024
+      fr: Évaluation du stock de Saumon Chinook (Oncorhynchus tshawytscha) d’origine naturelle de la côte ouest de l’île de Vancouver de 2024
+    authors:
+      - family: DFO
+  - series: resdoc
+    number: 2026/020
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/94ccc8b2-491c-4207-baa0-11e3d65fc22a?lang=en
+    title:
+      en: West Coast of Vancouver Island Natural‑Origin Chinook Salmon (Oncorhynchus tshawytscha) Stock Assessment in 2024
+      fr: Évaluation du stock de saumon chinook (Oncorhynchus Tshawytscha) d’origine naturelle de la côte ouest de l’île de Vancouver de 2024
+    authors:
+      - given: Nicholas
+        family: Brown
+        orcid: 0000-0002-9093-4098
+      - given: Carrie
+        family: Holt
+        orcid: 0000-0002-4699-9978
+      - given: James
+        family: Irvine
+        orcid: 0000-0002-5314-0109
+      - given: Wilf
+        family: Luedke
+      - given: Diana
+        family: McHugh
+      - given: Michael
+        family: Thom
+
+interval:
+  level: 0.5
+  type: confidence
+
+metrics:
+  catch:
+    units: "n"
+    notes: Catch data from ocean fisheries are derived from the exploitation rate in ocean fisheries for the Robertson Creek Hatchery CWT indicator applied to the terminal run reconstruction.
+  spawning_stock:
+    units: "n"
+    ratios: [b_msy]
+    notes: Estimated spawner abundances returning to 17 escapement indicator streams
+  status_score:
+    units: score
+    notes: Proportion of CUs within SMU that have WSP status above red.
+  limit_reference:
+    units: score
+    applies_to: status_score
+    notes: CU-status based LRP. 100% of CUs within SMU have Wild Salmon Policy status above red to be above the LRP. The zone boundary is one.
+  upper_stock_reference:
+    units: "n"
+    applies_to: spawning_stock
+    basis: s_msy
+    multiplier: 0.85
+    notes: 85% Smsy based on summation of population Smsy values based on low productivity assumption and does not consider variation in productivities among CUs.
+  target_reference:
+    units: "n"
+    applies_to: spawning_stock
+    basis: other
+    multiplier: 1
+    notes: Projection-based reference points, associated with 50% probability of all inlets being above lower benchmarks
+  lower_threshold:
+    units: "n"
+    basis: s_gen
+    multiplier: 1
+    bounds: true
+    notes: Summed Sgen values estimated from integrated watershed-area model using 17 user-defined indicator streams.
+  upper_threshold:
+    units: "n"
+    basis: s_msy
+    multiplier: 0.85
+    bounds: true
+    notes: Summed 0.85 Smsy estimated from integrated watershed-area model using 17 user-defined indicator streams.
+  fishing_pressure:
+    units: proportion
+    ratios: [removal_reference]
+    notes: Estimated exploitation rate based on Robertson Creek Hatchery Chinook coded-wire tag recoveries
+  removal_reference:
+    units: proportion
+    basis: u_msy
+    multiplier: 1
+    bounds: true
+    notes: Umsy based on low productivity assumption. Interquartile range of 30% to 54% provided to emphasize the uncertainty in the estimate.
