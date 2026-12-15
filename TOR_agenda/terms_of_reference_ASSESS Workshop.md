@@ -1,5 +1,5 @@
 
-# 2027 TESA Workshop on Developing an Open Database of Canadian Fisheries Stock Assessment Outputs
+# 2027 TESA Workshop: Developing an Open Database of Canadian Fisheries Stock Assessment Outputs
 
 ## Terms of Reference (ToR) 
 
