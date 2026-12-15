@@ -10,15 +10,17 @@
 
 | Time | Activity |
 |------|----------|
-| 10:00 | Roundtable: Participant Introductions |
-| 10:40 | Motivation and Scope of Workshop (Catarina Wor and Jacob Burbank) |
-| 11:00 | Introducing CanSTAR: the template and the database prototype behind it (Dan Ricard, Sean Anderson, Zhipeng Wu)|
-| 12:00 | Head count for Wednesday dinner, then lunch break |
+| 09:30 | Roundtable: Participant Introductions |
+| 10:00 | Motivation and Scope of Workshop (Catarina Wor and Jacob Burbank) |
+| 10:30 | Introducing CanSTAR: the template and the database prototype behind it (Dan Ricard, Sean Anderson, Zhipeng Wu)|
+| 11:00 | The RAM legacy stock assessment database (Dan Ricard)|
+| 11:40 | Head count for Wednesday dinner, then lunch break |
 | 13:00 | **Plenary by External Expert:** AdviceXplorer Database Concept and Show and Tell (Carlos Pinto) |
-| 14:00 | break |
-| 15:00 | SPRS Database Show and Tell (Zhipeng Wu, Tom Bird and Erika Anderson) |
-| 15:15 | Roundtable: thoughts from participants and hopes for the workshop |
-| 16:30 | Introduction and discussion of break out groups themes and overview of the day and plan for days 2 and 3. |
+| 13:45 | participant talk TBD |
+| 14:15 | SPSR Database Show and Tell (Zhipeng Wu, Tom Bird and Erika Anderson) |
+| 14:45 | break |
+| 15:00 | Roundtable: thoughts from participants and hopes for the workshop |
+| 15:45 | Introduction and discussion of break out groups themes and overview of the day and plan for days 2 and 3. |
 | 17:00 | Adjourn |
 
 ---
@@ -28,10 +30,11 @@
 
 | Time | Activity |
 |------|----------|
-| 10:00 | Recap   |
-| 10:40 | Break |
-| 10:30 | break out groups |
-| 12:00 | Lunch |
+| 09:30 | Recap   |
+| 09:45 | break out groups |
+| 10:30 | Break |
+| 10:45 | break out groups |
+| 11:50 | Lunch |
 | 13:00 | break out groups |
 | 15:00 | Break |
 | 15:15 | Summary Report from break out groups and plenary discussion |
@@ -44,9 +47,11 @@
 
 | Time | Activity |
 |------|----------|
-| 10:00 | Quick Recap of Wednesday |
-| 10:30 | break out groups |
-| 12:00 | Lunch |
+| 09:30 | Quick Recap of Wednesday |
+| 09:50 | break out groups |
+| 10:30 | Break |
+| 10:45 | break out groups |
+| 11:50 | Lunch |
 | 13:00 | Reports from break out groups |
 | 14:00 | Discussion on next steps: Governance structure, user interface and continued development  |
 | 15:30 | Break |
