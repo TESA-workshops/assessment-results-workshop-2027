@@ -1,5 +1,7 @@
 
-# 2027 TESA Assessment Database Workshop - Terms of Reference (ToR) 
+# 2027 TESA Workshop on Developing an Open Database of Canadian Fisheries Stock Assessment Outputs
+
+## Terms of Reference (ToR) 
 
 **Technical Expertise for Stock Assessment (TESA) Workshop**  
 **Title:** Developing an Open Database of Canadian Fisheries Stock Assessment Outputs  
