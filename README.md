@@ -1,6 +1,6 @@
-# 2027 TESA Assessment Database workshop 
+# 2027 TESA workshop: Developing an open database of Canadian fisheries stock assessment outputs
 
-Repository to support the planning, organisation and delivery of the 2027 TESA workshop “Developing an open database of Canadian fisheries stock assessment outputs” .
+Repository to support the planning, organisation, delivery and reporting.
 
 ## Terms of Reference
 
