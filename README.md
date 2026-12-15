@@ -89,7 +89,6 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | NL     | Paul Regular       | paul.regular@dfo-mpo.gc.ca       |                 |
 | NL     | Hannah Murphy      | hannah.murphy@dfo-mpo.gc.ca      |                 |
 | NL     | Jenna Makrides     | jenna.makrides@dfo-mpo.gc.ca     |                 |
-| NL     | Elizabeth Coughlan | elizabeth.coughlan@dfo-mpo.gc.ca |                 |
 | PAC    | Dylan Glaser       | dylan.glaser@dfo-mpo.gc.ca       |                 |
 | PAC    | Erin Porszt        | erin.porszt@dfo-mpo.gc.ca        |                 |
 | PAC    | Zhipeng Wu         | zhipeng.wu@dfo-mpo.gc.ca         |                 |
