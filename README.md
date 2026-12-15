@@ -26,22 +26,6 @@ Repository to support the planning, organisation and delivery of the 2027 TESA w
 
 ## Schedule
 
-### Tuesday January 12 2027
-
-|Time||
-|-|-|
-
-### Wednesday January 13 2027
-
-|Time||
-|-|-|
-
-
-
-### Thursday January 14 2027
-
-|Time||
-|-|-|
 
 
 # Day 1 - Tuesday, January 12, 2027
