@@ -1,0 +1,79 @@
+entered_by:
+  name: Meghan Burton
+  email: Meghan.Burton@dfo-mpo.gc.ca
+  date: 2026-11-25
+
+year_assessed: 2024
+assessment_type: update
+
+stock:
+  name:
+    en: Green Sea Urchin
+    fr: Oursin vert
+  species:
+    scientific: Strongylocentrotus droebachiensis
+    aphia_id: 124321
+  region: pacific
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+components:
+  NEVI:
+    name:
+      en: Northeast Vancouver Island
+      fr: Nord-est de l’île de Vancouver
+  SEVI:
+    name:
+      en: Southeast Vancouver Island
+      fr: Sud-est de l’île de Vancouver
+
+method:
+  type: surplus_production
+  software: jags
+
+meeting:
+  date: 2024-05-23
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/b874bcf9-58dc-4a0f-9abd-88f70ce39ec3?lang=en
+
+publications:
+  - series: sr
+    number: 2025/004
+    year: 2025
+    url: https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41279906.pdf
+    title:
+      en: Stock Status Update and Harvest Options for the Green Sea Urchin (Strongylocentrotus droebachiensis) Fishery in British Columbia, 2024-2027
+      fr: Évaluation des stocks et options de quota pour la pêche à l’oursin vert (Strongylocentrotus droebachiensis) en Colombie-Britannique, 2024-2027
+    authors:
+      - family: DFO
+
+interval:
+  level: 0.95
+  type: confidence
+
+metrics:
+  catch:
+    units: t
+    notes: Set by management. The fishing season generally goes from September - March. For the purpose of this database, "year" as listed is the first year in a fishing season, so for instance catch for the 2024-2025 season would be listed as 2024.
+  total_allowable_catch:
+    units: t
+    notes: Set by management. The fishing season generally goes from September - March. For the purpose of this database, "year" as listed is the first year in a fishing season, so for instance TAC for the 2024-2025 season would be listed as 2024.
+  msy:
+    units: t
+    notes: Calculated triennially with development of model in 2003. Calculated on previous year's data to project 3 years into the future. For instance for the 2024 SR, fishery data up to the 2022-2023 fishing season and survey data up to 2023 were used to produce an MSY estimate, assumed to be constant for the 2024-2025 to 2026-2027 fishing seasons. The fishing season generally goes from September - March. For the purpose of this database, "year" as listed is the first year in a fishing season, so for instance MSY for the 2024-2025 season would be listed as 2024.
+  index:
+    units: n/m2
+    survey: Fishery independent survey
+    min_size: 55
+    bounds: true
+    notes: Management changed minimum size limit in 2026 to 50 mm. Survey in PFMA 12 has been surveyed annually or biennially from 1995 - 2018, and has been surveyed triennially since 2018. Survey in PFMA 19 has been surveyed annually or biennially from 2008 - 2016, and in 2020 and will be surveyed triennially from 2020 onward. Year is the year in which the survey occured.
+  limit_reference:
+    units: n/m2
+    basis: other
+    multiplier: 0.5
+    notes: "Based on D_recover. LRP is provisional. \"Since both stocks have demonstrated the ability to increase from a density of 0.9 legal-sized urchins per metre-squared, without reducing harvest, that density is considered a suitable USR for both stocks. Based on evidence as described below, the LRP could be arbitrarily set at 0.5*Dmin which is equivalent to 0.5*USR.\" There is evidence that Green Sea Urchin stocks can persist even when densities decline to\nvalues much lower than this suggested LRP. Sea Otters are known predators of many shellfish species, including sea urchins. In Surge Bay, Southeast Alaska, where Sea Otters were established in the early 1970’s, mean Green Sea Urchin densities were 0.08 urchins/m2 in 1978 and 0.16 urchins/m2 in 1988 (Estes and Duggins 1995). These density estimates are for all size categories combined, so the mean legal-size density would have been be lower than these values. Green Sea Urchin populations in Surge Bay sustained themselves at these low levels between 1978 and 1988, and the candidate reference points are well above these measured densities.\""
+  upper_stock_reference:
+    units: n/m2
+    basis: other
+    multiplier: 1
+    notes: "Based on D_recover. USR is provisional. \"Since both stocks have demonstrated the ability to increase from a density of 0.9 legal-sized urchins per metre-squared, without reducing harvest, that density is considered a suitable USR for both stocks. Based on evidence as described below, the LRP could be arbitrarily set at 0.5*Dmin which is equivalent to 0.5*USR.\" There is evidence that Green Sea Urchin stocks can persist even when densities decline to\nvalues much lower than this suggested LRP. Sea Otters are known predators of many shellfish species, including sea urchins. In Surge Bay, Southeast Alaska, where Sea Otters were established in the early 1970’s, mean Green Sea Urchin densities were 0.08 urchins/m2 in 1978 and 0.16 urchins/m2 in 1988 (Estes and Duggins 1995). These density estimates are for all size categories combined, so the mean legal-size density would have been be lower than these values. Green Sea Urchin populations in Surge Bay sustained themselves at these low levels between 1978 and 1988, and the candidate reference points are well above these measured densities.\""

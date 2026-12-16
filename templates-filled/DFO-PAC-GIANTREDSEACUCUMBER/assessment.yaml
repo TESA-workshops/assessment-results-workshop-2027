@@ -1,0 +1,72 @@
+entered_by:
+  name: Meghan Burton
+  email: Meghan.Burton@dfo-mpo.gc.ca
+  date: 2026-11-25
+
+year_assessed: 2011
+assessment_type: full
+
+stock:
+  name:
+    en: Giant Red Sea Cucumber
+    fr: Giant Red Sea Cucumber
+  species:
+    scientific: Apostichopus californicus
+    en: Giant Red Sea Cucumber
+    fr: Holothurie de Californie
+    aphia_id: 529363
+  region: pacific
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+method:
+  type: index_based
+  software: none
+
+meeting:
+  date: 2009-12-01
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/0f7ad01b-3014-4c31-bec3-607359126e64?lang=en
+
+publications:
+  - series: resdoc
+    number: 2010/105
+    year: 2011
+    url: https://waves-vagues.dfo-mpo.gc.ca/Library/342503.pdf
+    title:
+      en: Assessment Framework for Sea Cucumber (Parastichopus californicus) in British Columbia.
+      fr: Cadre d'évaluation pour le concombre de mer (Parastichopus californicus) en Colombie-Britannique
+    authors:
+      - given: Nicholas M.T.
+        family: Duprey
+      - given: Claudia M.
+        family: Hand
+      - given: Janet
+        family: Lochead
+      - given: Wayne
+        family: Hajas
+
+interval:
+
+metrics:
+  catch:
+    units: t
+  total_allowable_catch:
+    units: t
+  index:
+    units: n/m
+    survey: Fishery independent survey
+    notes: Density for sea cucumbers (as a linear density of number/m shoreline) are reported at the PFMA subarea level. Surveys have been done strategically in order to open new areas to fishing. No PFMA subarea has been surveyed more than twice. Currently an RSIA exists to use a new coastwide survey to estimate density in numbers/m2 for cucumbers to allow stock status to be determined. This is not likely to continue at the PFMA subarea level.
+  limit_reference:
+    units: n/m2
+    basis: b_recover
+    multiplier: 1
+    notes: LRP and USR were updated in Hajas et al. 2023 (https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41109211.pdf). LRP is calculated from the average of the 99% CI of the spatial density of the two experimental fishing areas with the lowest seen densities. This is a quasi - D_recover. LRP is 0.029 sea cucumbers/m2
+  upper_stock_reference:
+    units: n/m2
+    basis: other
+    multiplier: 1
+    notes: LRP and USR were updated in Hajas et al. 2023 (https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41109211.pdf). USR is calculated from the average of the 99% CI of the spatial density across all experimental fishing areas. USR is 0.038 sea cucumbers/m2
+  fishing_pressure:
+    units: proportion
+    notes: Annual harvest rates not to exceed range of 2.0 - 8.0% of estimated pre-harvest biomass, and triennial harvest amounts should not exceed 5.7 - 18.8% of pre-harvest biomass. This is variable between QMAs (Quota Management Area) and across years. QMA definitions change every year so they are not really comparable over a timeseries.
