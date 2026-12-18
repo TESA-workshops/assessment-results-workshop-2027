@@ -35,8 +35,8 @@ Repository to support the planning, organisation, delivery and reporting.
 |------|----------|
 | 09:30 | Roundtable: Participant Introductions |
 | 10:00 | Motivation and Scope of Workshop (Catarina Wor and Jacob Burbank) |
-| 10:30 | Introducing CanSTAR: the template and the database prototype behind it (Dan Ricard, Sean Anderson, Zhipeng Wu)|
-| 11:00 | The RAM legacy stock assessment database (Dan Ricard)|
+| 10:30 | Introducing CanSTAR: the template and the database prototype behind it (Daniel Ricard, Sean Anderson, Zhipeng Wu)|
+| 11:00 | The RAM legacy stock assessment database (Daniel Ricard)|
 | 11:40 | Head count for Wednesday dinner, then lunch break |
 | 13:00 | **Plenary by External Expert:** AdviceXplorer Database Concept and Show and Tell (Carlos Pinto) |
 | 13:45 | participant talk TBD |
@@ -112,9 +112,7 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | ARC    | Sheila Atchison    | sheila.atchison@dfo-mpo.gc.ca    |                 |
 | ARC    | Sam Fulton         | samantha.fulton@dfo-mpo.gc.ca    |                 |
 | GULF   | Daniel Ricard      | daniel.ricard@dfo-mpo.gc.ca      |Steering Committe|
-| GULF   | David Fishman      | david.fishman@dfo-mpo.gc.ca      |                 |
 | GULF   | Quentin Stoyel     | quentin.stoyel@dfo-mpo.gc.ca     |                 |
-| GULF   | Natalie Asselin    | natalie.asselin@dfo-mpo.gc.ca    |                 |
 | MAR    | Freya Keyser       | freya.keyser@dfo-mpo.gc.ca       |                 |
 | MAR    | Yihao Yin          | yihao.yin@dfo-mpo.gc.ca          |                 |
 | MAR    | Mike McMahon       | mike.mcmahon@dfo-mpo.gc.ca       |                 |
