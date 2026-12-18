@@ -1451,7 +1451,7 @@ function buildTemplate() {
     }
     if (f === "survey") hint = hintText("survey");
     if (f === "max_age" && m.id !== "fishing_pressure") hint = hintText("max_age");
-    if (f === "min_size" || f === "max_size") hint = hintText(f);
+    if (f === "min_size" || f === "max_size") hint = tr("in mm, ", "en mm, ") + hintText(f);
     if (f === "age" && m.id === "recruitment") hint = lowerFirst(fieldLabel("age"));
     if (f === "applies_to") hint = m.id === "fishing_pressure"
       ? hintText("fp_applies_to") + colon() + bar(STOCK_SERIES.filter(s => s !== "status_score"))
