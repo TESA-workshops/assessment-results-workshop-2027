@@ -1,0 +1,87 @@
+entered_by:
+  name: Laurie Maynard
+  email: laurie.maynard@dfo-mpo.gc.ca
+  date: 2026-12-21
+
+year_assessed: 2026
+assessment_type: full
+
+stock:
+  name:
+    en: 4TVn Fall Atlantic Herring
+    fr: 4TVn Hareng de l'Atlantique d'automne
+  species:
+    scientific: Clupea harengus
+    en: Atlantic Herring
+    fr: Hareng de l'Atlantique
+    aphia_id: 126417
+  area:
+    en: NAFO 4TVn
+    fr: OPANO 4TVn
+  region: gulf
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+components:
+  spring_atlantic_herring:
+    name:
+      en: Spring Atlantic Herring
+      fr: Hareng de l'Atlantique de printemps
+  fall_atlantic_herring:
+    name:
+      en: Fall Atlantic Herring
+      fr: Hareng de l'Atlantique d'automne
+
+method:
+  type: age_structured
+  software: wham
+
+meeting:
+  date: 2026-03-18
+  url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/6184c2b2-f4c4-4d77-9c73-95257c6fb0b7?lang=fr
+  csas_process: https://dmapps/en/csas-sccs/meetings/645/view/
+
+publications:
+  - series: fsar
+    number: 2026/032
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/f5637db9-067e-447b-a211-32d7b6ff64e1?lang=fr
+    title:
+      en: Southern Gulf of St. Lawrence (NAFO Division 4TVn) Fall Spawning Atlantic Herring (Clupea harengus) Stock Assessment to 2025
+      fr: Évaluation de la composante reproductrice d'automne du hareng de l’atlantique (Clupea harengus) dans le sud du golfe du Saint-Laurent (division 4TVn de l’OPANO) jusqu’en 2025
+    authors:
+      - family: DFO
+
+interval:
+  level: 0.95
+  type: confidence
+
+metrics:
+  catch:
+    units: t
+  total_allowable_catch:
+    units: t
+  spawning_stock:
+    units: t
+    bounds: true
+  limit_reference:
+    units: t
+    basis: b0
+    multiplier: 0.2
+  upper_stock_reference:
+    units: t
+    basis: b0
+    multiplier: 0.4
+  removal_reference:
+    units: 1/yr
+    basis: f_msy
+    multiplier: 1
+  natural_mortality:
+    units: 1/yr
+    min_age: 7
+    bounds: true
+  recruitment:
+    units: millions
+    age: 2
+    bounds: true
