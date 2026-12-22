@@ -1,0 +1,100 @@
+entered_by:
+  name: Kendra Holt
+  email: Kendra.Holt@dfo-mpo.gc.ca
+  date: 2026-12-10
+
+year_assessed: 2026
+assessment_type: full
+
+stock:
+  name:
+    en: Sablefish
+    fr: Morue charbonnière
+  species:
+    scientific: Anoplopoma fimbria
+    en: Sablefish
+    fr: Morue charbonnière
+    aphia_id: 159463
+  area:
+    en: Pacific, Coastwide
+  region: pacific
+  management: dfo
+  fish_stock_provisions: true
+  in_sustainability_survey: true
+
+method:
+  type: age_structured
+  software: tmb
+
+meeting:
+  date: 2026-06-18
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings-reunions/92cffb9c-1973-473a-9cfd-47a7e77d5302?lang=en
+  csas_process: https://dmapps/en/csas-sccs/requests/2047/view/
+
+publications:
+  - series: fsar
+    number: 2026/056
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/16640bda-5ed4-4f87-b8f7-6c29f07f8778?lang=en
+    title:
+      en: Updated Operating Model and Management Procedure Evaluation for British Columbia Sablefish (Anoplopoma fimbria) for 2026/27
+      fr: Mise à jour du modèle opérationnel et de l’évaluation des procédures de gestion  pour la morue charbonnière (Anoplopoma fimbria) en Colombie-Britannique pour 2026 2027
+    authors:
+      - given: DFO
+
+interval:
+  level: 0.95
+  type: credible
+
+metrics:
+  catch:
+    units: t
+  msy:
+    units: t
+    bounds: true
+    notes: MSY is for legal-sized (> 55cm) fish
+  spawning_stock:
+    units: t
+    bounds: true
+    ratios: [b_msy]
+    notes: Refers to female spawning stock biomass
+  total_stock:
+    units: t
+    bounds: true
+  limit_reference:
+    units: t
+    applies_to: spawning_stock
+    basis: b_msy
+    multiplier: 0.4
+    bounds: true
+    notes: Relative to female spawning stock biomass
+  upper_stock_reference:
+    units: t
+    applies_to: spawning_stock
+    basis: b_msy
+    multiplier: 0.8
+    bounds: true
+    notes: Relative to female spawning stock biomass
+  target_reference:
+    units: t
+    applies_to: spawning_stock
+    basis: b_msy
+    multiplier: 1
+    bounds: true
+    notes: Relative to female spawning stock biomass
+  fishing_pressure:
+    units: proportion
+    applies_to: total_stock
+    bounds: true
+    ratios: [removal_reference]
+    notes: Relative to legal-sized (> 55cm) fish; not 'total stock'.
+  removal_reference:
+    units: proportion
+    basis: u_msy
+    multiplier: 1
+    bounds: true
+    notes: Relative to legal-sized (> 55cm) fish
+  recruitment:
+    units: millions
+    age: 1
+    bounds: true

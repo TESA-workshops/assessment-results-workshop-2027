@@ -1,0 +1,83 @@
+entered_by:
+  name: Laura Alsip
+  email: Laura.Alsip@dfo-mpo.gc.ca
+  date: 2026-12-18
+
+year_assessed: 2022
+assessment_type: full
+
+stock:
+  name:
+    en: Great Slave Lake Lake Whitefish
+    fr: Grand corégone du lac des Esclaves
+  species:
+    scientific: Coregonus clupeaformis
+    en: Lake Whitefish
+    fr: Grand corégone
+  area:
+    en: Main Basin
+    fr: Bassin principal
+  region: arctic
+  management: dfo
+  fish_stock_provisions: false
+  in_sustainability_survey: true
+
+method:
+  type: surplus_production
+  software: other
+  software_notes: JABBA v 2.3.1, implemented in R using JAGS
+
+meeting:
+  date: 2024-05-22
+  url: https://csas-scas.dfo-mpo.gc.ca/meetings/1d8bc64f-cca0-4ce1-b1c5-845161b82095
+  csas_process: https://dmapps/en/csas-sccs/processes/741/view/
+
+publications:
+  - series: fsar
+    number: 2026/018
+    year: 2026
+    url: https://csas-scas.dfo-mpo.gc.ca/publications-publications/f026be3b-f504-405a-84ae-b91bd0914953?lang=en
+    title:
+      en: Lake Whitefish (Coregonus clupeaformis) Stock Assessment for Great Slave Lake, 2022
+      fr: Évaluation des stocks de grand corégone (Coregonus clupeaformis) dans le Grand lac des Esclaves, 2022
+    authors:
+      - family: DFO
+
+interval:
+  level: 0.95
+  type: credible
+
+metrics:
+  catch:
+    units: t
+    notes: Annual commercial Lake Whitefish harvest.
+  total_allowable_catch:
+    units: t
+    notes: Combined TAH of Lake Whitefish and Lake Trout.
+  msy:
+    units: t
+    bounds: true
+  total_stock:
+    units: t
+    bounds: true
+    ratios: [b_msy]
+  limit_reference:
+    units: t
+    basis: b_msy
+    multiplier: 0.4
+    bounds: true
+  upper_stock_reference:
+    units: t
+    basis: b_msy
+    multiplier: 0.8
+    bounds: true
+  target_reference:
+    units: t
+    basis: b_msy
+    multiplier: 1
+    bounds: true
+  fishing_pressure:
+    units: 1/yr
+    type: aggregate
+    bounds: true
+    ratios: [f_msy]
