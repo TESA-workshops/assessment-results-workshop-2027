@@ -84,17 +84,16 @@ Repository to support the planning, organisation, delivery and reporting.
 
 # Break out Groups
 
-- Data input files: the experince of inputting the data, dealing with complex stocks and non-standard assessment frameworks (Catarina Wor)
-- The database structure, design, and hosting (Wu Zhipeng, Dan Ricard, Tom Bird)
-- Data visualization (Sean Anderson)
-- Outreach (TBD)
-- Governance structure and funding of database and associated products (TBD)
+- Data input files: the experience of inputting the data, dealing with complex stocks and non-standard assessment frameworks (Catarina Wor) - day 2
+- The database structure, design, and hosting (Wu Zhipeng, Dan Ricard) - day 2
+- Data visualization (Paul Regular) - day 2
+- Outreach (Robyn Forrest) - day 3
+- Governance structure and maintenance of database and associated products (Tom Bird) - day 3
 
 
 ## Workshop dinner
 
 ## Travels
-
 
 
 ### Accommodation and parking
