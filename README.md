@@ -81,7 +81,17 @@ Repository to support the planning, organisation, delivery and reporting.
 | 15:50 | Discussion on workshop report: assigning tasks and deadlines |
 | 16:30 | Wrap-Up (Catarina Wor and Jacob Burbank) |
 
-### Workshop dinner
+
+# Break out Groups
+
+- Data input files: the experince of inputting the data, dealing with complex stocks and non-standard assessment frameworks (Catarina Wor)
+- The database structure, design, and hosting (Wu Zhipeng, Dan Ricard, Tom Bird)
+- Data visualization (Sean Anderson)
+- Outreach (TBD)
+- Governance structure and funding of database and associated products (TBD)
+
+
+## Workshop dinner
 
 ## Travels
 
@@ -135,4 +145,4 @@ Most participants are planning to travel on the 11th and 15th of January to allo
 | QC     | Mathieu Desgagnés  | mathieu.desgagnes@dfo-mpo.gc.ca  |                 |
  
 
-Awaiting confirmation of participants from all regions to finalize participants list 
+
