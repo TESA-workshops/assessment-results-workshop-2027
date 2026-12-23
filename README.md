@@ -82,7 +82,7 @@ Repository to support the planning, organisation, delivery and reporting.
 | 16:30 | Wrap-Up (Catarina Wor and Jacob Burbank) |
 
 
-# Break out Groups
+# Breakout Groups
 
 - Data input files: the experience of inputting the data, dealing with complex stocks and non-standard assessment frameworks (Catarina Wor) - day 2
 - The database structure, design, and hosting (Wu Zhipeng, Dan Ricard) - day 2
